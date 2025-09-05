@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<label>
+    <input list="f">
+</label>
+<datalist id="f">
+        <option value="option1">
+        <option value="option2">
+        <option value="option3">
+
+    </datalist>
+    <button onclick="getValue()">re value</button>
+
+    
+    <script>
+        function getValue() {
+            if (!document.getElementById('f')) {
+                console.error('Datalist with id "f" not found');
+                return;
+            }
+            const datalist = document.getElementById('f');
+            const option = datalist.children;
+            option[0].value = 'ادرار';
+            option[1].value = 't2';
+            option[2].value = 't3';
+            const bh = element?.dataset?.lang || "EN"; 
+            location.reload();
+        }
+    </script>
+
+</body>
+</html>
